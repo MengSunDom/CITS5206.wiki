@@ -1,4 +1,6 @@
 
-[minutes of each meeting.docx](https://uniwa-my.sharepoint.com/:w:/r/personal/24002421_student_uwa_edu_au/Documents/Microsoft%20Teams%20%E8%81%8A%E5%A4%A9%E6%96%87%E4%BB%B6/minutes%20of%20each%20meeting.docx?d=wd5294886fdc140d287f79c11f14bc2f2&csf=1&web=1&e=2110AE)
+[minutes of each meeting.docx](https://uniwa-my.sharepoint.com/:w:/g/personal/24002421_student_uwa_edu_au/EYZIKdXB_dJAh_ecEfFLwvIBT0xBV4eGdb4gMsdPf9uH_g?e=WFpB9P)
 
-[Group Accountability Documents.xlsx](https://uniwa-my.sharepoint.com/:x:/r/personal/24002421_student_uwa_edu_au/Documents/Microsoft%20Teams%20%E8%81%8A%E5%A4%A9%E6%96%87%E4%BB%B6/Group%20Accountability%20Documents.xlsx?d=w52ffdbc8d25945429956d915a7ce15e6&csf=1&web=1&e=I4yrks)
+[Group Accountability Documents.xlsx](https://uniwa-my.sharepoint.com/:x:/g/personal/24002421_student_uwa_edu_au/Ecjb_1JZ0kJFmVbZFafOFeYBu9hi3Gx9FG9wuORLo_EYuQ?e=mNCeVs)
+
+[Project Chapter.docx](https://uniwa-my.sharepoint.com/:w:/g/personal/24002421_student_uwa_edu_au/Ed2bqnuwBTZPpBaqKdxhCUYBNcmwiYwCJ3sBkLymAjC24Q?e=6Ndxl8)
